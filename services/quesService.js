@@ -21,6 +21,84 @@ exports.getQuestionsEnergy = asyncHandler(async (req, res) => {
     data: ques,
   });
 });
+
+exports.getQuestionswildFires = asyncHandler(async (req, res) => {
+  const ques = await Ques.find({ category: "Wild fires" }).select(
+    "-result -explain"
+  );
+  res.status(201).json({
+    status: "success",
+    data: ques,
+  });
+});
+exports.getQuestionsAirQuality = asyncHandler(async (req, res) => {
+  const ques = await Ques.find({ category: "Air Quality" }).select(
+    "-result -explain"
+  );
+  res.status(201).json({
+    status: "success",
+    data: ques,
+  });
+});
+
+exports.getQuestionsGreengases = asyncHandler(async (req, res) => {
+  const ques = await Ques.find({ category: "Greengases Gases" }).select(
+    "-result -explain"
+  );
+  res.status(201).json({
+    status: "success",
+    data: ques,
+  });
+});
+
+exports.getQuestionsSoil = asyncHandler(async (req, res) => {
+  const ques = await Ques.find({ category: "Soil" }).select("-result -explain");
+  res.status(201).json({
+    status: "success",
+    data: ques,
+  });
+});
+
+exports.getQuestionsWater = asyncHandler(async (req, res) => {
+  const ques = await Ques.find({ category: "Water" }).select(
+    "-result -explain"
+  );
+  res.status(201).json({
+    status: "success",
+    data: ques,
+  });
+});
+
+exports.getQuestionsBiodiversity = asyncHandler(async (req, res) => {
+  const ques = await Ques.find({ category: " Biodiversity" }).select(
+    "-result -explain"
+  );
+  res.status(201).json({
+    status: "success",
+    data: ques,
+  });
+});
+
+exports.getQuestionsSocialandEconomic = asyncHandler(async (req, res) => {
+  const ques = await Ques.find({ category: "Social and Economic" }).select(
+    "-result -explain"
+  );
+  res.status(201).json({
+    status: "success",
+    data: ques,
+  });
+});
+
+exports.getQuestionsSealevels = asyncHandler(async (req, res) => {
+  const ques = await Ques.find({ category: "Sea levels" }).select(
+    "-result -explain"
+  );
+  res.status(201).json({
+    status: "success",
+    data: ques,
+  });
+});
+
 exports.getQuestion = asyncHandler(async (req, res) => {
   const id = req.params;
   const ques = await Ques.findById(id).select("-result -explain");
