@@ -6,7 +6,7 @@ const quesSchema = new mongoose.Schema(
     ques: {
       type: String,
       trim: true,
-      required: [true, "fullName required"],
+      required: [true, "question required"],
     },
     result1: { type: String },
     result2: { type: String },
