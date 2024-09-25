@@ -38,11 +38,13 @@ const userSchema = new mongoose.Schema(
       type: Boolean,
       default: true,
     },
-    results: {
-      answer: [String],
-      result: Number,
-      category: String,
-    },
+    results: [
+      {
+        answer: [String],
+        result: Number,
+        category: String,
+      },
+    ],
   },
   { timestamps: true }
 );
