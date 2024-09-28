@@ -23,15 +23,15 @@ router
   .route("/")
   .post(authService.protect, authService.allowedTo("admin"), createQuestion);
 
-router.route("/Energy").get(getQuestionsEnergy);
-router.route("/WildFires").get(getQuestionswildFires);
-router.route("/AirQuality").get(getQuestionsAirQuality);
-router.route("/Sealevels").get(getQuestionsSealevels);
-router.route("/SocialandEconomic").get(getQuestionsSocialandEconomic);
-router.route("/Biodiversity").get(getQuestionsBiodiversity);
-router.route("/Water").get(getQuestionsWater);
-router.route("/Soil").get(getQuestionsSoil);
-router.route("/Greengases").get(getQuestionsGreengases);
+router.route("/renewable-energy").get(getQuestionsEnergy);
+router.route("/wild-fires").get(getQuestionswildFires);
+router.route("/air-quality").get(getQuestionsAirQuality);
+router.route("/sea-levels").get(getQuestionsSealevels);
+// router.route("/SocialandEconomic").get(getQuestionsSocialandEconomic);
+// router.route("/Biodiversity").get(getQuestionsBiodiversity);
+router.route("/water").get(getQuestionsWater);
+router.route("/soil").get(getQuestionsSoil);
+router.route("/greenhouse-gases").get(getQuestionsGreengases);
 
 router
   .route("/:id")

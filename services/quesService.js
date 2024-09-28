@@ -13,7 +13,7 @@ exports.createQuestion = asyncHandler(async (req, res) => {
 });
 
 exports.getQuestionsEnergy = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: "Renewable Energy" }).select(
+  const ques = await Ques.find({ category: "renewable-energy" }).select(
     "-result -explain"
   );
   res.status(201).json({
@@ -23,7 +23,7 @@ exports.getQuestionsEnergy = asyncHandler(async (req, res) => {
 });
 
 exports.getQuestionswildFires = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: "Wild fires" }).select(
+  const ques = await Ques.find({ category: "wild-fires" }).select(
     "-result -explain"
   );
   res.status(201).json({
@@ -32,7 +32,7 @@ exports.getQuestionswildFires = asyncHandler(async (req, res) => {
   });
 });
 exports.getQuestionsAirQuality = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: "Air Quality" }).select(
+  const ques = await Ques.find({ category: "air-quality" }).select(
     "-result -explain"
   );
   res.status(201).json({
@@ -42,7 +42,7 @@ exports.getQuestionsAirQuality = asyncHandler(async (req, res) => {
 });
 
 exports.getQuestionsGreengases = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: "Greengases Gases" }).select(
+  const ques = await Ques.find({ category: "greenhouse-gases" }).select(
     "-result -explain"
   );
   res.status(201).json({
@@ -52,7 +52,7 @@ exports.getQuestionsGreengases = asyncHandler(async (req, res) => {
 });
 
 exports.getQuestionsSoil = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: "Soil" }).select("-result -explain");
+  const ques = await Ques.find({ category: "soil" }).select("-result -explain");
   res.status(201).json({
     status: "success",
     data: ques,
@@ -60,7 +60,7 @@ exports.getQuestionsSoil = asyncHandler(async (req, res) => {
 });
 
 exports.getQuestionsWater = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: "Water" }).select(
+  const ques = await Ques.find({ category: "water" }).select(
     "-result -explain"
   );
   res.status(201).json({
@@ -69,28 +69,28 @@ exports.getQuestionsWater = asyncHandler(async (req, res) => {
   });
 });
 
-exports.getQuestionsBiodiversity = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: " Biodiversity" }).select(
-    "-result -explain"
-  );
-  res.status(201).json({
-    status: "success",
-    data: ques,
-  });
-});
+// exports.getQuestionsBiodiversity = asyncHandler(async (req, res) => {
+//   const ques = await Ques.find({ category: " Biodiversity" }).select(
+//     "-result -explain"
+//   );
+//   res.status(201).json({
+//     status: "success",
+//     data: ques,
+//   });
+// });
 
-exports.getQuestionsSocialandEconomic = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: "Social and Economic" }).select(
-    "-result -explain"
-  );
-  res.status(201).json({
-    status: "success",
-    data: ques,
-  });
-});
+// exports.getQuestionsSocialandEconomic = asyncHandler(async (req, res) => {
+//   const ques = await Ques.find({ category: "Social and Economic" }).select(
+//     "-result -explain"
+//   );
+//   res.status(201).json({
+//     status: "success",
+//     data: ques,
+//   });
+// });
 
 exports.getQuestionsSealevels = asyncHandler(async (req, res) => {
-  const ques = await Ques.find({ category: "Sea levels" }).select(
+  const ques = await Ques.find({ category: "sea-levels" }).select(
     "-result -explain"
   );
   res.status(201).json({
